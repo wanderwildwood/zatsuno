@@ -12,6 +12,8 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -64,7 +66,7 @@ fun CompassScreen(model: CompassModel, onBack: () -> Unit) {
     val live by model.live.collectAsState()
     val points = stringArrayResource(R.array.points)
     Screen(stringResource(R.string.home_compass), onBack) { modifier ->
-        Column(modifier.padding(horizontal = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            Column(modifier.padding(horizontal = 20.dp).verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
             val heading = live.heading
             Rose(heading, listOf(points[0], points[2], points[4], points[6]), Modifier.padding(top = 6.dp).size(176.dp))
             val headingText = when {
