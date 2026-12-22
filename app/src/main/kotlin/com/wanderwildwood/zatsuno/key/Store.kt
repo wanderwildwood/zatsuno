@@ -304,7 +304,10 @@ object ReminderPlan {
  * action.
  */
 object Recheck {
-    private const val CHANNEL = "recheck2"
+    private const val CHANNEL = "recheck3"
+
+    /** The channel before it had the notification light; a channel keeps the light it was made with. */
+    private const val DARK_CHANNEL = "recheck2"
     /** The first channel had no sound attributes of its own; its settings cannot be changed once made, so it is replaced. */
     private const val OLD_CHANNEL = "recheck"
     /** The one notification of the versions before each patient had their own. */
@@ -419,7 +422,9 @@ object Recheck {
     fun channel(context: Context) {
         val manager = context.getSystemService(NotificationManager::class.java)
         manager.deleteNotificationChannel(OLD_CHANNEL)
-        manager.createNotificationChannel(
+        LightChannel.ensure(
+            manager,
+            DARK_CHANNEL,
             NotificationChannel(CHANNEL, context.getString(R.string.recheck_channel), NotificationManager.IMPORTANCE_HIGH).apply {
                 // The buzz is made by [buzz], as an alarm, so a phone in the pocket and a background app both feel it once.
                 enableVibration(false)
