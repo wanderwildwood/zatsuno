@@ -82,7 +82,8 @@ fun LightningBlock() {
                 Spacer(Modifier.height(10.dp))
                 for (c in counts) {
                     Row(Modifier.fillMaxWidth().padding(vertical = 1.dp)) {
-                        TextMMD(text = format.format(Date(c.at)), style = MaterialTheme.typography.labelSmall, modifier = Modifier.width(64.dp))
+                        TextMMD(text = format.format(Date(c.at)), style = MaterialTheme.typography.labelSmall, maxLines = 1, softWrap = false,
+                            modifier = Modifier.width(72.dp).padding(end = 6.dp).narrowToFit(from = 0f))
                         TextMMD(
                             text = stringResource(R.string.lightning_row, Lightning.seconds(c.seconds),
                                 Lightning.distance(Lightning.miles(c.seconds)), Lightning.distance(Lightning.km(c.seconds))),

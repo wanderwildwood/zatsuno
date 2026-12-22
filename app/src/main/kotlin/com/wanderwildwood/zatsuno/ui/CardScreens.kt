@@ -77,7 +77,9 @@ fun CardLines(card: Card, bordered: Boolean) {
                 TextMMD(
                     text = stringResource(CardOnLockScreen.label(field)),
                     style = MaterialTheme.typography.labelSmall,
-                    modifier = Modifier.width(92.dp).padding(top = 2.dp),
+                    maxLines = 1,
+                    softWrap = false,
+                    modifier = Modifier.width(92.dp).padding(top = 2.dp, end = 4.dp).narrowToFit(from = 0f),
                 )
                 TextMMD(
                     text = text,
