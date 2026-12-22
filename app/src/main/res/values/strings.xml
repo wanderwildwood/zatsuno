@@ -674,6 +674,8 @@
     <string name="note_recheck">Monitoring: vital signs every %1$s min.</string>
 
     <!-- The reassessment reminder -->
+    <string name="recheck_off">Notifications are off, so a reminder is only a short buzz.</string>
+    <string name="recheck_turn_on">Turn on notifications</string>
     <string name="recheck_channel">Reassessment reminders</string>
     <string name="recheck_end">End assessment</string>
     <string name="reminder_open">Open the assessment</string>

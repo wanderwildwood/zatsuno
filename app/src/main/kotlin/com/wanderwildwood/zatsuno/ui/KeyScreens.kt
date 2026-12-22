@@ -1,5 +1,6 @@
 package com.wanderwildwood.zatsuno.ui
 
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import android.content.Context
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.border
@@ -885,6 +886,7 @@ private fun LazyListScope.monitor(
             TextMMD(text = stringResource(R.string.key_next_check, state.note.time(inc.nextCheck(state.key))),
                 style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold, modifier = Modifier.padding(horizontal = 20.dp, vertical = 10.dp))
         }
+        item(key = "quiet") { RemindersOffRow() }
     }
     item(key = "recheck") {
         WideButton(stringResource(R.string.key_recheck), Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp)) { onStage(Stage.PRIMARY) }
@@ -1157,5 +1159,29 @@ fun ReadOutBox(text: String) {
         TextMMD(text = stringResource(R.string.key_read_out), style = MaterialTheme.typography.labelSmall)
         Spacer(Modifier.height(4.dp))
         SelectionContainer(Modifier.textActions()) { TextMMD(text = text, style = MaterialTheme.typography.bodyMedium) }
+    }
+}
+
+/** Where the phone does not let the app show notifications, a due reassessment is one short buzz: said here, with a way to the setting. */
+@Composable
+private fun RemindersOffRow() {
+    val context = LocalContext.current
+    val allowed = { context.getSystemService(android.app.NotificationManager::class.java).areNotificationsEnabled() }
+    var on by remember { mutableStateOf(allowed()) }
+    LifecycleResumeEffect(Unit) {
+        on = allowed()
+        onPauseOrDispose {}
+    }
+    if (!on) Column {
+        TextMMD(text = stringResource(R.string.recheck_off), style = MaterialTheme.typography.bodyMedium,
+            modifier = Modifier.padding(horizontal = 20.dp, vertical = 6.dp))
+        WideButton(stringResource(R.string.recheck_turn_on), Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp)) {
+            runCatching {
+                context.startActivity(
+                    android.content.Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+                        .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, context.packageName),
+                )
+            }
+        }
     }
 }
