@@ -24,7 +24,6 @@ import androidx.compose.ui.unit.dp
 import com.mudita.mmd.components.divider.HorizontalDividerMMD
 import com.mudita.mmd.components.text.TextMMD
 import com.mudita.mmd.components.text_field.TextFieldMMD
-import com.mudita.mmd.components.top_app_bar.TopAppBarMMD
 import com.wanderwildwood.zatsuno.R
 import com.wanderwildwood.zatsuno.search.Hit
 import com.wanderwildwood.zatsuno.search.Kind
