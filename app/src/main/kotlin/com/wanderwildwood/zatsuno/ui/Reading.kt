@@ -3,6 +3,7 @@ package com.wanderwildwood.zatsuno.ui
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -13,29 +14,32 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.text.selection.SelectionContainer
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.runtime.setValue
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.LazyListState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
-import com.mudita.mmd.components.divider.HorizontalDividerMMD
-import com.wanderwildwood.zatsuno.card.CardStore
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.toggleableState
+import androidx.compose.ui.state.ToggleableState
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
@@ -44,6 +48,8 @@ import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
+import com.mudita.mmd.components.checkbox.CheckboxMMD
+import com.mudita.mmd.components.divider.HorizontalDividerMMD
 import com.mudita.mmd.components.text.TextMMD
 import com.wanderwildwood.zatsuno.Given
 import com.wanderwildwood.zatsuno.R
@@ -51,11 +57,11 @@ import com.wanderwildwood.zatsuno.aid.Block
 import com.wanderwildwood.zatsuno.aid.Page
 import com.wanderwildwood.zatsuno.aid.SeeLinks
 import com.wanderwildwood.zatsuno.aid.TickStore
-import com.mudita.mmd.components.checkbox.CheckboxMMD
-import java.io.File
+import com.wanderwildwood.zatsuno.card.CardStore
 import com.wanderwildwood.zatsuno.compass.CompassModel
 import com.wanderwildwood.zatsuno.compass.Fix
 import com.wanderwildwood.zatsuno.knots.Knot
+import java.io.File
 
 /** Text that can be selected, with Define and the other text apps behind the selection ⋮. */
 @Composable
@@ -230,9 +236,9 @@ private fun BlockView(
         // A checklist's point: a box and the words, the whole row taking the tap.
         is Block.Point -> if (checklist) Row(
             verticalAlignment = Alignment.CenterVertically,
-            modifier = Modifier.fillMaxWidth().clickable { onTick(block.text) }.padding(vertical = 3.dp),
+            modifier = Modifier.fillMaxWidth().semantics { role = Role.Checkbox; toggleableState = ToggleableState(block.text in ticked) }.clickable { onTick(block.text) }.padding(vertical = 3.dp),
         ) {
-            CheckboxMMD(checked = block.text in ticked, onCheckedChange = { onTick(block.text) })
+            CheckboxMMD(checked = block.text in ticked, onCheckedChange = { onTick(block.text) }, modifier = Modifier.clearAndSetSemantics {})
             Spacer(Modifier.width(8.dp))
             TextMMD(text = link(block.text), style = body)
         } else Row(Modifier.padding(vertical = 3.dp)) {
