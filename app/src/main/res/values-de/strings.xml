@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Field Kit</string>
+
+    <!-- Read aloud by a screen reader -->
+    <string name="cd_back">Zurück</string>
+    <string name="cd_about">Über</string>
+    <string name="cd_search">Suchen</string>
+    <string name="cd_share">Senden</string>
+    <string name="cd_clear">Leeren</string>
+    <string name="cd_more">Mehr</string>
+
+    <!-- ============================================================ -->
+    <!-- Home -->
+
+    <string name="home_call">Hilfe rufen</string>
+    <string name="home_card">Für den Notfall</string>
+    <string name="home_aid">Erste Hilfe</string>
+    <string name="home_disasters">Katastrophen</string>
+    <string name="home_knots">Knoten</string>
+    <string name="home_compass">Kompass</string>
+
+    <!-- ============================================================ -->
+    <!-- Search -->
+
+    <string name="search_hint">Erste Hilfe, Katastrophen, Knoten suchen</string>
+    <string name="search_none">Nichts hier passt dazu.</string>
+    <!-- Under a result: which part of the app it is in -->
+    <string name="kind_aid">Erste Hilfe</string>
+    <string name="kind_disaster">Katastrophe</string>
+    <string name="kind_knot">Knoten</string>
+    <string name="kind_compass">Kompass</string>
+    <string name="kind_card">Deine Karte</string>
+    <!-- Words the emergency card is found by -->
+    <string name="card_keywords">Notfallkarte, ICE, für den Notfall, Notfallausweis, Blutgruppe, Allergien, Medikamente, Arzneimittel, Erkrankungen, Vorerkrankungen, Notfallkontakt, nächste Angehörige</string>
+    <!-- Words the compass is found by. Comma-separated; translate as words people would type. -->
+    <string name="compass_keywords">Kompass, Peilung, Kurs, Richtung, Norden, wahrer Norden, magnetischer Norden, Deklination, Position, Standort, wo bin ich, Koordinaten, Breitengrad, Längengrad, GPS, DMS, Grad Minuten Sekunden, Maidenhead, Planquadrat, Position teilen, Karte, einfrieren</string>
+
+    <!-- ============================================================ -->
+    <!-- First-aid pages -->
+
+    <!-- The last line of every first-aid page -->
+    <string name="aid_disclaimer">Diese Seite ersetzt weder eine Erste-Hilfe-Ausbildung noch den Ruf nach Hilfe.</string>
+    <!-- Before the page's sources: "Sources: MedlinePlus (NIH), …" -->
+    <string name="aid_sources">Quellen:</string>
+    <!-- The row a first-aid page keeps the rest under (why, when to get care, what not to do, sources). Tapping it opens the rest in place. -->
+    <string name="aid_more">Mehr</string>
+    <!-- Behind the ⋮ on a checklist page: unticks every box -->
+    <string name="ticks_clear">Haken entfernen</string>
+    <!-- A line that opens another page. %1$s is its title -->
+    <string name="see_page">%1$s ansehen</string>
+
+    <!-- "Flash SOS" on "Calling for help": the camera flash blinks · · · – – – · · · until stopped -->
+    <string name="sos_start">Blitz-SOS</string>
+    <string name="sos_stop">SOS stoppen</string>
+    <string name="sos_running">SOS blinkt. Der Bildschirm bleibt an, bis du es stoppst.</string>
+    <string name="sos_failed">Der Blitz konnte nicht verwendet werden. Schließe die Kamera und versuche es erneut.</string>
+
+    <!-- The flash-to-thunder counter on "Lightning" -->
+    <string name="lightning_how">Tippe auf Blitz, wenn du den Blitz siehst, auf Donner, wenn du den Donner hörst.</string>
+    <string name="lightning_flash">Blitz</string>
+    <string name="lightning_thunder">Donner</string>
+    <string name="lightning_counting">Wird gezählt. Tippe auf Donner, wenn du ihn hörst.</string>
+    <!-- %1$s seconds, %2$s miles, %3$s kilometers -->
+    <string name="lightning_result">%1$s s: etwa %2$s mi (%3$s km) entfernt</string>
+    <string name="lightning_row">%1$s s · %2$s mi (%3$s km)</string>
+    <!-- NWS: "If you hear thunder, lightning is close enough to strike you." and 30 minutes after the last thunder -->
+    <string name="lightning_in_range">Wenn du Donner hören kannst, ist der Blitz nah genug, um dich zu treffen. Bring dich jetzt in Sicherheit und bleibe dort noch 30 Minuten nach dem letzten Donner.</string>
+    <!-- Read aloud by a screen reader for the More row once it is open: tapping closes it -->
+    <string name="aid_less">Weniger</string>
+
+    <!-- ============================================================ -->
+    <!-- Position (compass, and the "Calling for help" page) -->
+
+    <string name="pos_title">Deine Position</string>
+    <string name="pos_waiting">Deine Position wird ermittelt. Unter freiem Himmel dauert das bis zu einer Minute.</string>
+    <string name="pos_need_permission">Field Kit braucht den Standort, um deine Position und den wahren Norden anzuzeigen. Er bleibt auf diesem Telefon.</string>
+    <string name="pos_allow">Standort erlauben</string>
+    <string name="pos_settings">App-Einstellungen öffnen</string>
+    <string name="pos_off">Der Standort ist auf diesem Telefon ausgeschaltet.</string>
+    <string name="pos_turn_on">Standort einschalten</string>
+    <!-- %1$s is meters, %2$s how old: "±8 m · 12 s old" -->
+    <string name="pos_accuracy">±%1$s m · %2$s</string>
+    <string name="pos_accuracy_unknown">Genauigkeit unbekannt · %1$s</string>
+    <string name="age_now">gerade eben</string>
+    <!-- %1$s is a number of seconds -->
+    <string name="age_seconds">%1$s s alt</string>
+    <!-- %1$s is a number of minutes -->
+    <string name="age_minutes">%1$s min alt</string>
+    <string name="age_hours">%1$s h alt</string>
+    <string name="pos_share">Position teilen</string>
+    <string name="pos_map">In Karte öffnen</string>
+    <!-- The same two, short, for the row of three buttons under the compass -->
+    <string name="compass_share">Teilen</string>
+    <string name="compass_map">Karte</string>
+    <!-- %1$s is the number to dial -->
+    <string name="pos_dial">%1$s wählen</string>
+    <string name="pos_dial_note">Die Notrufnummer hängt vom Land ab. 112 und 911 werden beide angeboten; wenn du unsicher bist, versuche 112, dann 911.</string>
+    <!-- First line of a shared position. %1$s the time, %2$s meters -->
+    <string name="share_heading">Meine Position um %1$s, auf %2$s m genau:</string>
+    <string name="share_heading_no_accuracy">Meine Position um %1$s:</string>
+    <string name="map_label">Meine Position</string>
+    <!-- Over a position another app sent to "Calling for help" without a name for it -->
+    <string name="pos_given">Von anderer App gesendete Position</string>
+    <!-- First line of a shared position another app sent. %1$s is its name -->
+    <string name="share_heading_given">%1$s:</string>
+    <string name="pos_use_phone">Position dieses Telefons verwenden</string>
+    <string name="no_map">Nichts auf diesem Telefon öffnet eine Karte.</string>
+    <string name="no_dialer">Dieses Telefon kann nicht wählen.</string>
+    <string name="copied">Kopiert</string>
+    <string name="no_app">Nichts auf diesem Telefon öffnet das.</string>
+
+    <!-- ============================================================ -->
+    <!-- Compass -->
+
+    <string name="compass_true">Wahrer Norden</string>
+    <!-- %1$s is the declination, like "6.1° W" -->
+    <string name="compass_declination">Deklination %1$s</string>
+    <string name="compass_true_needs_fix">Wahrer Norden braucht zuerst eine Positionsbestimmung.</string>
+    <string name="compass_no_sensor">Dieses Telefon hat keinen Kompasssensor.</string>
+    <string name="compass_flat">Halte das Telefon waagerecht, fern von Metall.</string>
+    <string name="compass_calibrate">Noch nicht kalibriert: Führe das Telefon einige Male in einer Acht.</string>
+    <string name="compass_silent">Der Kompasssensor liefert keinen Wert. Entferne dich von Metall und Magneten und öffne dann den Kompass erneut.</string>
+    <string name="compass_freeze">Einfrieren</string>
+    <string name="compass_resume">Fortsetzen</string>
+    <string name="compass_frozen">Festgehalten. Nichts auf diesem Bildschirm wird aktualisiert.</string>
+    <string name="dir_east">O</string>
+    <string name="dir_west">W</string>
+    <!-- Eight points of the compass, in order from north -->
+    <string-array name="points">
+        <item>N</item>
+        <item>NO</item>
+        <item>O</item>
+        <item>SO</item>
+        <item>S</item>
+        <item>SW</item>
+        <item>W</item>
+        <item>NW</item>
+    </string-array>
+    <!-- Beside the heading: M for magnetic, T for true -->
+    <string name="heading_magnetic">M</string>
+    <string name="heading_true">W</string>
+    <string name="label_decimal">Dezimal</string>
+    <string name="label_dms">GMS</string>
+    <string name="label_locator">Planquadrat</string>
+    <!-- Before the US National Grid / MGRS reference: "USNG 17S LV 59477 40147" -->
+    <string name="label_grid">USNG</string>
+
+    <!-- ============================================================ -->
+    <!-- Knots -->
+
+    <!-- %1$s is the step number -->
+    <string name="knot_step">Schritt %1$s</string>
+
+    <string name="knot_overhand">Überhandknoten</string>
+    <string name="knot_overhand_use">Als Stopper am Seilende und als Anfang vieler anderer Knoten.</string>
+    <string name="knot_overhand_1">Bilde eine Schlaufe, wobei das Ende über das stehende Teil kreuzt.</string>
+    <string name="knot_overhand_2">Führe das Ende von hinten herum und von unten durch die Schlaufe. Ziehe beide Enden fest.</string>
+
+    <string name="knot_figure_eight">Achterknoten</string>
+    <string name="knot_figure_eight_use">Ein größerer Stopper als der Überhandknoten und leichter zu öffnen.</string>
+    <string name="knot_figure_eight_1">Bilde eine Schlaufe, wobei das Ende über das stehende Teil kreuzt.</string>
+    <string name="knot_figure_eight_2">Führe das Ende hinter dem stehenden Teil herum.</string>
+    <string name="knot_figure_eight_3">Führe es von vorn durch die Schlaufe nach unten. Ziehe fest; es sollte wie eine 8 aussehen.</string>
+
+    <string name="knot_figure_eight_loop">Achterschlinge</string>
+    <string name="knot_figure_eight_loop_use">Eine starke feste Schlaufe, die nicht verrutscht, am Seilende oder in der Mitte.</string>
+    <string name="knot_figure_eight_loop_1">Falte das Seil zu einer langen Bucht.</string>
+    <string name="knot_figure_eight_loop_2">Binde mit dem doppelten Seil einen Achterknoten und lass die Falte als Schlaufe stehen. Halte die Stränge nebeneinander und ziehe fest.</string>
+
+    <string name="knot_bowline">Palstek</string>
+    <string name="knot_bowline_use">Eine feste Schlaufe am Seilende, die unter Last hält und danach leicht zu öffnen ist.</string>
+    <string name="knot_bowline_1">Bilde eine kleine Schlaufe im stehenden Teil, die Seite zum Ende hin oben. Lass genug Seil für die große Schlaufe.</string>
+    <string name="knot_bowline_2">Führe das Ende von unten durch die kleine Schlaufe nach oben und hinter dem stehenden Teil herum.</string>
+    <string name="knot_bowline_3">Führe es neben sich selbst wieder durch die kleine Schlaufe nach unten. Halte Ende und Schlaufenseite zusammen und ziehe am stehenden Teil.</string>
+
+    <string name="knot_clove_hitch">Mastwurf</string>
+    <string name="knot_clove_hitch_use">Bindet ein Seil schnell an Pfosten oder Geländer und lässt sich leicht verstellen. Kann sich lösen, wenn die Zugrichtung ständig wechselt.</string>
+    <string name="knot_clove_hitch_1">Wickle das Ende um den Pfosten.</string>
+    <string name="knot_clove_hitch_2">Kreuze es über sich selbst und wickle erneut herum.</string>
+    <string name="knot_clove_hitch_3">Stecke das Ende unter diese letzte Kreuzung. Ziehe beide Enden.</string>
+
+    <string name="knot_two_half_hitches">Zwei halbe Schläge</string>
+    <string name="knot_two_half_hitches_use">Bindet ein Seil an einen Ring, Pfosten oder Baum und hält bei gleichmäßigem Zug.</string>
+    <string name="knot_two_half_hitches_1">Führe das Ende um den Pfosten und zurück neben das stehende Teil.</string>
+    <string name="knot_two_half_hitches_2">Führe es über das stehende Teil, dahinter herum und unter sich selbst hervor. Das ist ein halber Schlag.</string>
+    <string name="knot_two_half_hitches_3">Mache einen zweiten auf die gleiche Weise, etwas weiter. Schiebe sie fest.</string>
+
+    <string name="knot_taut_line">Abspannknoten</string>
+    <string name="knot_taut_line_use">Eine verstellbare Schlaufe für Zelt- und Planenabspannungen: Verschieben zum Spannen, dann hält sie.</string>
+    <string name="knot_taut_line_1">Führe das Ende um den Hering und zurück neben die Leine.</string>
+    <string name="knot_taut_line_2">Wickle es zweimal um die Leine, rückwärts zum Hering, innerhalb der Schlaufe.</string>
+    <string name="knot_taut_line_3">Führe es über die Wicklungen hinaus und mache außerhalb eine weitere Windung um die Leine, unter sich selbst durchgesteckt. Verschiebe den Knoten zum Spannen.</string>
+
+    <string name="knot_sheet_bend">Schotstek</string>
+    <string name="knot_sheet_bend_use">Verbindet zwei Seile, auch unterschiedlicher Dicke.</string>
+    <string name="knot_sheet_bend_1">Bilde eine Bucht im dickeren Seil.</string>
+    <string name="knot_sheet_bend_2">Führe das andere Ende von unten durch die Bucht und hinter beiden Schenkeln herum.</string>
+    <string name="knot_sheet_bend_3">Kreuze es über die Bucht und stecke es unter sein eigenes stehendes Teil. Ziehe fest.</string>
+
+    <string name="knot_square_knot">Kreuzknoten</string>
+    <string name="knot_square_knot_use">Bindet die beiden Enden einer Schnur um etwas, etwa einen Verband oder ein Bündel. Nicht zum Verbinden von Seilen unter Last.</string>
+    <string name="knot_square_knot_1">Rechts über links: Kreuze die Enden und stecke eines darunter.</string>
+    <string name="knot_square_knot_2">Links über rechts: Kreuze sie andersherum und stecke erneut. Jedes Ende kommt neben seinem eigenen Teil heraus.</string>
+    <string name="knot_square_knot_3">Ziehe beide Endenpaare fest.</string>
+
+    <string name="knot_prusik">Prusik</string>
+    <string name="knot_prusik_use">Eine Schlaufe aus dünnerer Reepschnur, die bei Last am Seil greift und unbelastet gleitet: für einen gleitenden Anker oder zum Ziehen.</string>
+    <string name="knot_prusik_1">Lege die Schnurschlaufe hinter das Seil und führe ein Ende um das Seil und durch das andere Ende.</string>
+    <string name="knot_prusik_2">Wiederhole das zweimal, drei Wicklungen insgesamt, innerhalb der ersten. Richte die Wicklungen flach und nebeneinander aus und belaste sie, um den Griff zu prüfen.</string>
+
+    <string name="knot_double_fishermans">Doppelter Spierenstich</string>
+    <string name="knot_double_fishermans_use">Verbindet zwei Seile sicher oder bildet eine Schnurschlaufe für einen Prusik. Nach Belastung schwer zu öffnen.</string>
+    <string name="knot_double_fishermans_1">Lege die beiden Enden nebeneinander, in entgegengesetzte Richtungen. Wickle ein Ende zweimal um beide Seile und führe es dann zurück durch die Wicklungen.</string>
+    <string name="knot_double_fishermans_2">Mach das Gleiche mit dem anderen Ende in die andere Richtung.</string>
+    <string name="knot_double_fishermans_3">Ziehe an den stehenden Teilen, sodass die beiden Knoten zusammenrutschen.</string>
+
+    <string name="knot_timber_hitch">Zimmermannsstich</string>
+    <string name="knot_timber_hitch_use">Zieht oder hebt einen Baumstamm oder Pfahl. Hält unter Zug und fällt bei Lose ab.</string>
+    <string name="knot_timber_hitch_1">Führe das Ende um den Stamm.</string>
+    <string name="knot_timber_hitch_2">Führe es um das stehende Teil.</string>
+    <string name="knot_timber_hitch_3">Verdrehe es dreimal um sein eigenes Teil. Ziehe am stehenden Teil, damit die Windungen greifen.</string>
+    <string name="knot_square_lashing">Kreuzbund</string>
+    <string name="knot_square_lashing_use">Verbindet zwei rechtwinklig gekreuzte Stangen: eine Schiene, eine Trage, ein Schutzgerüst.</string>
+    <string name="knot_square_lashing_1">Binde einen Mastwurf an die senkrechte Stange, knapp unter der Querstange. Verdrehe das kurze Ende um das lange Teil.</string>
+    <string name="knot_square_lashing_2">Wickle: vor der Querstange hoch, hinter der Senkrechten herum, vor der Querstange herunter, hinter der Senkrechten herum. Drei oder vier Windungen, jede auf der Querstange außerhalb der letzten und an der Senkrechten innerhalb. Ziehe jede Windung fest.</string>
+    <string name="knot_square_lashing_3">Verschnüre: zwei oder drei Windungen zwischen den Stangen um die Wicklungen. Ziehe sie kräftig an; sie straffen den ganzen Bund.</string>
+    <string name="knot_square_lashing_4">Schließe mit einem Mastwurf an der Querstange ab.</string>
+
+    <!-- ============================================================ -->
+    <!-- In case of emergency card -->
+
+    <string name="card_title">Für den Notfall</string>
+    <string name="card_empty">Ein paar Zeilen für den, der dich verletzt findet: wer du bist, deine Blutgruppe, Allergien, Medikamente, Vorerkrankungen und wen man anrufen soll. Jede Zeile ist freiwillig. Alles bleibt auf diesem Telefon.</string>
+    <string name="card_fill">Karte ausfüllen</string>
+    <string name="card_edit">Bearbeiten</string>
+    <string name="card_done">Fertig</string>
+    <string name="card_name">Name</string>
+    <string name="card_blood">Blutgruppe</string>
+    <string name="card_allergies">Allergien</string>
+    <string name="card_medications">Medikamente</string>
+    <string name="card_conditions">Vorerkrankungen</string>
+    <string name="card_contacts">Notfallkontakte</string>
+    <string name="card_note">Notiz</string>
+    <string name="card_add_contact">Aus Kontakten hinzufügen</string>
+    <string name="card_from_medicine">Aus Medicine übernehmen</string>
+    <string name="cd_remove">Entfernen</string>
+    <!-- Short labels, beside each line on the card and on the lock screen -->
+    <string name="card_name_short">Name</string>
+    <string name="card_blood_short">Blut</string>
+    <string name="card_allergies_short">Allergien</string>
+    <string name="card_medications_short">Medikamente</string>
+    <string name="card_conditions_short">Erkrankungen</string>
+    <string name="card_contact_short">Anruf</string>
+    <string name="card_note_short">Notiz</string>
+    <string name="card_on_lock_screen">Auf dem Sperrbildschirm anzeigen</string>
+    <string name="card_lock_warning">Jeder, der das Telefon in der Hand hält, kann lesen, was dort steht, ohne es zu entsperren. Genau das soll es für jemanden sein, der dir hilft, und das ist der Preis überall sonst.</string>
+    <string name="card_lock_glance">Der Sperrbildschirm zeigt sie über die App Glance an, wenn Glance installiert und eingeschaltet ist.</string>
+    <string name="card_lock_on">Auf dem Sperrbildschirm angezeigt, über Glance.</string>
+    <string name="card_lock_off">Nicht auf dem Sperrbildschirm angezeigt.</string>
+    <!-- Someone sent from Contacts ("Add to emergency card") -->
+    <string name="card_given_ask">Zu den Notfallkontakten auf deiner Karte hinzufügen?</string>
+    <string name="card_given_ask_from">%1$s bietet diese Person für die Notfallkontakte auf deiner Karte an. Hinzufügen?</string>
+    <string name="card_given_ask_unknown">Eine nicht erkennbare App bietet diese Person für die Notfallkontakte auf deiner Karte an. Füge sie nur hinzu, wenn du das gerade angefordert hast.</string>
+    <string name="card_given_already">Bereits einer der Notfallkontakte auf deiner Karte.</string>
+    <string name="card_given_add">Hinzufügen</string>
+    <string name="card_given_cancel">Abbrechen</string>
+    <string name="card_given_done">Zur Notfallkarte hinzugefügt</string>
+
+    <!-- ============================================================ -->
+    <!-- Patient assessment: the Patient Assessment System as questions, in the words WFA
+         courses (NOLS, WMI, WMA, SOLO) use. The question and answer ids are in
+         assets/key/key.txt; each key_q_ is a question, key_a_<question>_<answer> one of its
+         answers on a button, key_n_ the short name it goes under in the note. -->
+
+    <string name="home_key">Patientenuntersuchung</string>
+    <!-- Under the home row while a note is open. %1$s is a time -->
+    <string name="home_key_started">begonnen %1$s</string>
+    <string name="key_title">Patientenuntersuchung</string>
+    <string name="key_title_bar">Untersuchung</string>
+    <!-- The bar button that opens the note -->
+    <string name="key_note">Notiz</string>
+    <string name="key_not_sure">Unsicher</string>
+    <!-- In place of "Not sure" on a decision: the rescuer is undecided, not unsure -->
+    <string name="key_not_decided">Noch nicht entschieden</string>
+    <!-- The six stages, short, in the strip under the bar -->
+    <string name="key_stage_scene">Szene</string>
+    <string name="key_stage_primary">Primär</string>
+    <string name="key_stage_call">Anruf</string>
+    <string name="key_stage_secondary">Sekundär</string>
+    <string name="key_stage_treat">Behandlung</string>
+    <string name="key_stage_monitor">Überwachung</string>
+    <!-- The same stages in full: the heading of each, and on the button to the next -->
+    <string name="key_stage_scene_full">Szenenüberblick</string>
+    <string name="key_stage_primary_full">Primäruntersuchung (ABCDE)</string>
+    <string name="key_stage_call_full">Hilfe rufen</string>
+    <string name="key_stage_secondary_full">Sekundäruntersuchung</string>
+    <string name="key_stage_treat_full">Behandlung und Plan</string>
+    <string name="key_stage_monitor_full">Überwachung</string>
+    <!-- The button at the foot of each stage. %1$s is the next stage -->
+    <string name="key_next">Weiter: %1$s</string>
+    <string name="key_unsafe">Szene nicht sicher: Betrete sie nicht. Ruf aus sicherer Entfernung Hilfe. Werde nicht selbst zum Patienten.</string>
+    <string name="key_bsi">Handschuhe an, wenn vorhanden (Körperschutz, BSI).</string>
+    <string name="key_expose">Freilegen: Schau unter der Kleidung nach Verletzungen und bedecke sie dann wieder.</string>
+    <string name="key_pick_all">Alles Zutreffende auswählen.</string>
+    <!-- The bold line at the top when an answer hits a life threat -->
+    <string name="key_alarm_cpr">Nicht ansprechbar und keine normale Atmung: Hilfe rufen und mit der HLW beginnen.</string>
+    <string name="key_alarm_bleeding">Schwere Blutung: sofort direkter Druck.</string>
+    <string name="key_alarm_choking">Ersticken: jetzt handeln.</string>
+    <string name="key_alarm_breathing">Atemnot: jetzt helfen.</string>
+    <string name="key_alarm_anaphylaxis">Anaphylaxie: jetzt beim Anwenden des Adrenalin-Autoinjektors helfen.</string>
+    <string name="key_flags">Warnzeichen (Gründe, Hilfe zu rufen oder zu evakuieren):</string>
+    <string name="key_flags_none">Bisher keine Warnzeichen. Das heißt nicht, dass der Patient stabil ist.</string>
+    <string name="key_read_out">Mündlicher Bericht (SOAP)</string>
+    <string name="key_read_out_bar">Bericht</string>
+    <string name="key_decided">Evakuierungsentscheidung: Sie steht im Plan (P) der Notiz.</string>
+    <string name="key_look_see">Hauptbeschwerde</string>
+    <string name="key_look_body">Untersuchung von Kopf bis Fuß (DOTS)</string>
+    <string name="key_look_body_hint">Schauen, fragen und fühlen (Inspizieren und Palpieren), von Kopf bis Fuß. Tippe an, was du findest: Fehlstellung, offene Wunde, Druckschmerz, Schwellung.</string>
+    <string name="key_vitals">Vitalzeichen</string>
+    <string name="key_sample">SAMPLE-Anamnese</string>
+    <string name="key_opqrst">OPQRST (Schmerz)</string>
+    <string name="key_focused">Gezielte Prüfungen</string>
+    <string name="key_stroke_check">Schlaganfallprüfung (BE-FAST)</string>
+    <!-- Offered on Yes to "Is the patient you?". %1$s is the card's lines -->
+    <string name="key_card_offer">Von deiner Notfallkarte: %1$s</string>
+    <string name="key_card_use">In die Notiz übernehmen</string>
+    <string name="key_fits">Problemliste</string>
+    <string name="key_still">Noch nicht ausgeschlossen</string>
+    <!-- %1$s is a count -->
+    <string name="key_ruled_out">Ausgeschlossen (%1$s)</string>
+    <!-- Under a ruled-out page. %1$s the answers, %2$s their time -->
+    <string name="key_ruled_by">%1$s, %2$s</string>
+    <string name="key_cannot_settle">Kann im Gelände nicht ausgeschlossen werden.</string>
+    <string name="key_fits_none">Noch kein Problem erkannt.</string>
+    <string name="key_not_fine">Nichts hier besagt, dass der Patient stabil ist. Wenn du unsicher bist, ruf Hilfe.</string>
+    <string name="key_done_hint">Durchgeführte Behandlung, z. B. Unterschenkel geschient</string>
+    <string name="key_done_add">Zum Plan hinzufügen</string>
+    <!-- %1$s is a time -->
+    <string name="key_next_check">Nächste Kontrolle %1$s</string>
+    <string name="key_recheck">Erneut beurteilen: Primäruntersuchung und Vitalzeichen</string>
+    <string name="key_count">15 s zählen</string>
+    <string name="key_counting">Wird gezählt…</string>
+    <string name="key_save_check">Vitalzeichen speichern</string>
+    <string name="key_now">jetzt</string>
+    <string name="key_pulse_15">HF (Herzfrequenz): Schläge in 15 s</string>
+    <string name="key_breaths_15">AF (Atemfrequenz): Atemzüge in 15 s</string>
+    <!-- %1$s is a rate -->
+    <string name="key_per_minute">%1$s pro Minute</string>
+    <string name="key_skin">SCTM (Hautfarbe, Temperatur, Feuchtigkeit)</string>
+    <string name="key_pupils">Pupillen (PERRL)</string>
+    <string name="key_pupils_not_checked">Nicht geprüft</string>
+    <string name="key_share">Notiz senden</string>
+    <string name="key_end">Beenden</string>
+    <string name="key_end_assessment">Untersuchung beenden</string>
+    <string name="key_end_title">Diese Untersuchung beenden?</string>
+    <string name="key_end_text">Behalte die Notiz, dann wartet sie als letzte Notiz auf dem Startbildschirm, zum Kopieren oder Teilen. So oder so beginnt die nächste Untersuchung neu und die Erinnerungen für diesen Patienten enden.</string>
+    <string name="key_end_keep">Notiz behalten</string>
+    <string name="key_end_discard">Notiz verwerfen</string>
+    <string name="key_end_discard_armed">Verwerfen — erneut tippen</string>
+    <string name="key_end_cancel">Abbrechen</string>
+    <string name="home_last">Letzte Untersuchung</string>
+    <string name="home_last_ended">begonnen %1$s</string>
+    <string name="last_title">Letzte Untersuchung</string>
+    <string name="last_delete">Diese Notiz löschen</string>
+    <string name="last_delete_armed">Notiz löschen — erneut tippen</string>
+    <string name="key_note_empty">Noch nichts geschrieben.</string>
+
+    <!-- Scene size-up -->
+    <string name="key_q_safe">Ist die Szene sicher oder kann sie sicher gemacht werden?</string>
+    <string name="key_n_safe">Szenensicherheit</string>
+    <string name="key_a_safe_yes">Sicher</string>
+    <string name="key_a_safe_no">Nicht sicher</string>
+    <string name="key_q_what">Verletzungsmechanismus (MOI) oder Erkrankung: Was ist passiert?</string>
+    <string name="key_n_what">Verletzungsmechanismus oder Erkrankung</string>
+    <string name="key_a_what_fall">Sturz</string>
+    <string name="key_a_what_water">Im Wasser</string>
+    <string name="key_a_what_cold">Kälte</string>
+    <string name="key_a_what_heat">Hitze</string>
+    <string name="key_a_what_burn">Verbrennung: Feuer, Verbrühung, Strom oder Chemikalie</string>
+    <string name="key_a_what_bite_sting">Biss oder Stich</string>
+    <string name="key_a_what_lightning">Blitz</string>
+    <string name="key_a_what_swallowed">Gift: verschluckt, eingeatmet oder auf Haut oder Augen</string>
+    <string name="key_a_what_by_itself">Erkrankung: ohne Verletzung aufgetreten</string>
+    <string name="key_a_what_dont_know">Weiß nicht</string>
+    <string name="key_q_storm">Gewitter in der Nähe, jetzt oder gerade eben?</string>
+    <string name="key_n_storm">Gewitter</string>
+    <string name="key_a_storm_yes">Ja</string>
+    <string name="key_a_storm_no">Nein</string>
+    <string name="key_q_count">Wie viele Patienten?</string>
+    <string name="key_n_count">Anzahl der Patienten</string>
+    <string name="key_a_count_one">Einer</string>
+    <string name="key_a_count_more">Mehr als einer</string>
+
+    <!-- Primary assessment: responsiveness, then X-ABCDE -->
+    <string name="key_q_avpu">Reaktionsgrad: Wie reagieren sie auf dich?</string>
+    <string name="key_n_avpu">Bewusstsein (AVPU)</string>
+    <string name="key_a_avpu_alert">A: Wach</string>
+    <string name="key_a_avpu_voice">V: Reagiert auf Ansprache</string>
+    <string name="key_a_avpu_pain">P: Reagiert auf Schmerz (Kneifen)</string>
+    <string name="key_a_avpu_none">U: Nicht ansprechbar</string>
+    <string name="key_q_bleeding">Starke, lebensbedrohliche Blutung? Sieh unter der Kleidung und an ihnen nach (Blutabstrich).</string>
+    <string name="key_n_bleeding">Schwere Blutung</string>
+    <string name="key_a_bleeding_none">Keine</string>
+    <string name="key_a_bleeding_some">Leicht</string>
+    <string name="key_a_bleeding_heavy">Schwer: spritzend, sich sammelnd oder durchblutend</string>
+    <string name="key_q_airway">Atemweg: offen und frei?</string>
+    <string name="key_n_airway">Atemweg</string>
+    <string name="key_a_airway_clear">Offen und frei: spricht, weint oder Atemluft bewegt sich</string>
+    <string name="key_a_airway_noisy">Geräuschvoll: gurgelnd oder schnarchend</string>
+    <string name="key_a_airway_blocked">Verlegt: kann nicht sprechen, husten oder atmen; Hände am Hals</string>
+    <string name="key_q_breathing">Atmen sie normal?</string>
+    <string name="key_n_breathing">Atmung</string>
+    <string name="key_a_breathing_normal">Normal</string>
+    <string name="key_a_breathing_struggling">Angestrengt: schwer atmend, geräuschvoll oder kann keinen ganzen Satz sprechen</string>
+    <string name="key_a_breathing_gasping">Atmet nicht oder nur nach Luft schnappend</string>
+    <string name="key_q_skin">Schockzeichen: Ist die Haut blass oder grau, kühl oder feucht?</string>
+    <string name="key_n_skin">Hautzeichen eines Schocks</string>
+    <string name="key_a_skin_yes">Ja</string>
+    <string name="key_a_skin_no">Nein, normal</string>
+    <string name="key_q_head_hit">Wirbelsäulenmechanismus (MOI): Könnten ein Sturz, Schlag oder harte Landung Kopf, Hals oder Rücken verletzt haben?</string>
+    <string name="key_n_head_hit">Kopf- oder Wirbelsäulenmechanismus</string>
+    <string name="key_a_head_hit_yes">Ja</string>
+    <string name="key_a_head_hit_no">Nein</string>
+    <string name="key_q_move">CSM: Können sie Hände und Füße bewegen und fühlen?</string>
+    <string name="key_n_move">CSM (Durchblutung, Sensibilität, Motorik)</string>
+    <string name="key_a_move_yes">Ja</string>
+    <string name="key_a_move_no">Nein</string>
+    <string name="key_q_confused">Verändertes Bewusstsein: verwirrt, schläfrig oder verhält sich seltsam?</string>
+    <string name="key_n_confused">Verändertes Bewusstsein</string>
+    <string name="key_a_confused_yes">Ja</string>
+    <string name="key_a_confused_no">Nein</string>
+    <string name="key_q_cold">Umgebung: Sind sie kalt, nass oder auf kaltem Boden?</string>
+    <string name="key_n_cold">Umgebung: Kälte</string>
+    <string name="key_a_cold_yes">Ja</string>
+    <string name="key_a_cold_no">Nein</string>
+    <string name="key_q_hot">Umgebung: Ist ihnen heiß oder haben sie in der Hitze schwer gearbeitet?</string>
+    <string name="key_n_hot">Umgebung: Hitze</string>
+    <string name="key_a_hot_yes">Ja</string>
+    <string name="key_a_hot_no">Nein</string>
+
+    <!-- Call for help -->
+    <string name="key_q_called">Jetzt Hilfe rufen?</string>
+    <string name="key_n_called">Hilfe rufen</string>
+    <string name="key_a_called_called">Angerufen (Notrufnummer / Bergwacht)</string>
+    <string name="key_a_called_sent">Kein Signal: jemanden geschickt</string>
+    <string name="key_a_called_not_yet">Noch nicht nötig</string>
+
+    <!-- Secondary assessment: chief complaint and follow-ups -->
+    <string name="key_q_seen">Was siehst du, und was erzählen sie dir?</string>
+    <string name="key_n_seen">Hauptbeschwerde und Anzeichen</string>
+    <string name="key_a_seen_hurt_limb">Verletzter Arm oder verletztes Bein</string>
+    <string name="key_a_seen_pain">Schmerz</string>
+    <string name="key_a_seen_hard_breathe">Kurzatmig oder keuchend</string>
+    <string name="key_a_seen_chest_pain">Brustschmerz</string>
+    <string name="key_a_seen_choking">Ersticken</string>
+    <string name="key_a_seen_wound">Schnittwunde oder Blutung</string>
+    <string name="key_a_seen_cold_shiver">Kalt, zitternd</string>
+    <string name="key_a_seen_overheated">Überhitzt</string>
+    <string name="key_a_seen_face_speech">Gesicht oder Sprache verändert</string>
+    <string name="key_a_seen_bite_sting">Biss oder Stich</string>
+    <string name="key_a_seen_rash_swelling">Ausschlag oder Schwellung</string>
+    <string name="key_a_seen_lips_tongue">Geschwollene Lippen, Zunge oder Rachen; heisere Stimme</string>
+    <string name="key_a_seen_burn">Verbrennung</string>
+    <string name="key_a_seen_fit">Krampfanfall (Zucken oder Versteifen)</string>
+    <string name="key_a_seen_numb_white">Erfrierungszeichen: taube, weiße oder harte Haut</string>
+    <string name="key_a_seen_thirsty">Dehydrationszeichen: durstig, dunkler oder wenig Urin, Schwindel beim Aufstehen</string>
+    <string name="key_a_seen_vomit_diarrhea">Erbrechen oder Durchfall</string>
+    <string name="key_a_seen_water">War im Wasser</string>
+    <string name="key_a_seen_high_up">Unwohl in der Höhe</string>
+    <string name="key_a_seen_swallowed">Vergiftung: verschluckt, eingeatmet oder auf Haut oder Augen</string>
+    <string name="key_a_seen_diabetic">Diabetisch: zittrig, schwitzend, schwach oder verändertes Bewusstsein</string>
+    <string name="key_a_seen_blister">Blase oder Druckstelle</string>
+    <string name="key_a_seen_tick">Zecke</string>
+    <string name="key_q_deformed">Fehlstellung: verbogen oder falsch geformt oder stark geschwollen?</string>
+    <string name="key_n_deformed">Fehlstellung oder Schwellung</string>
+    <string name="key_a_deformed_yes">Ja</string>
+    <string name="key_a_deformed_no">Nein</string>
+    <string name="key_q_tender">Punktueller Druckschmerz: Tut sanftes Drücken auf den Knochen an einer Stelle scharf weh?</string>
+    <string name="key_n_tender">Punktueller Druckschmerz</string>
+    <string name="key_a_tender_yes">Ja</string>
+    <string name="key_a_tender_no">Nein</string>
+    <string name="key_q_use_limb">Können sie es belasten oder gebrauchen?</string>
+    <string name="key_n_use_limb">Gebrauchsfähig, belastbar</string>
+    <string name="key_a_use_limb_yes">Ja</string>
+    <string name="key_a_use_limb_no">Nein</string>
+    <string name="key_q_bite_kind">Was hat sie gebissen oder gestochen?</string>
+    <string name="key_n_bite_kind">Gebissen oder gestochen von</string>
+    <string name="key_a_bite_kind_snake">Schlange</string>
+    <string name="key_a_bite_kind_insect">Biene, Wespe oder anderes Insekt</string>
+    <string name="key_a_bite_kind_tick">Zecke</string>
+    <string name="key_a_bite_kind_animal">Tier oder Mensch (Hund, Fledermaus, Mensch…)</string>
+    <string name="key_a_bite_kind_other">Etwas anderes</string>
+    <string name="key_q_burn_kind">Was hat die Verbrennung verursacht?</string>
+    <string name="key_n_burn_kind">Ursache der Verbrennung</string>
+    <string name="key_a_burn_kind_heat">Flamme, heiße Flüssigkeit oder heiße Oberfläche</string>
+    <string name="key_a_burn_kind_electric">Strom</string>
+    <string name="key_a_burn_kind_chemical">Chemikalie</string>
+    <string name="key_a_burn_kind_smoke">Rauch oder Flammen im Gesichtsbereich (versengte Haare, Ruß, heisere Stimme, Husten)</string>
+    <string name="key_q_burn_serious">Ist die Verbrennung tief (weiß, ledrig oder verkohlt), größer als die Handfläche, rund um ein Gliedmaß, um Hals oder Brust oder im Gesicht, an Hals, Händen, Füßen, Achselhöhlen, einem Gelenk, der Leiste oder den Atemwegen?</string>
+    <string name="key_n_burn_serious">Schwere Verbrennung</string>
+    <string name="key_a_burn_serious_yes">Ja</string>
+    <string name="key_a_burn_serious_no">Nein</string>
+    <string name="key_q_frozen">Ist die Haut hart oder holzig oder nach dem Aufwärmen noch weiß, grau oder taub?</string>
+    <string name="key_n_frozen">Erfrorenes Gewebe</string>
+    <string name="key_a_frozen_yes">Ja</string>
+    <string name="key_a_frozen_no">Nein, wieder normal</string>
+
+    <!-- Secondary assessment: head-to-toe exam -->
+    <string name="key_q_body">Untersuchung von Kopf bis Fuß</string>
+    <string name="key_n_body">Untersuchung von Kopf bis Fuß</string>
+    <string name="key_place_head">Kopf</string>
+    <string name="key_place_neck">Hals</string>
+    <string name="key_place_chest">Brust</string>
+    <string name="key_place_belly">Bauch</string>
+    <string name="key_place_back">Rücken</string>
+    <string name="key_place_pelvis">Becken</string>
+    <string name="key_place_arms">Arme</string>
+    <string name="key_place_legs">Beine</string>
+    <string name="key_find_deformed">fehlgestellt</string>
+    <string name="key_find_bleeding">offene Wunde</string>
+    <string name="key_find_hurt">druckempfindlich</string>
+    <string name="key_find_swelling">geschwollen</string>
+    <string name="key_find_burned">verbrannt</string>
+    <string name="key_find_numb">CSM verloren</string>
+
+    <!-- Secondary assessment: SAMPLE history -->
+    <string name="key_q_you">Ist der Patient du (der Besitzer des Telefons)?</string>
+    <string name="key_n_you">Patient ist der Besitzer des Telefons</string>
+    <string name="key_a_you_yes">Ja</string>
+    <string name="key_a_you_no">Nein</string>
+    <string name="key_q_allergy_known">Haben sie eine bekannte Allergie und könnten sie darauf getroffen sein (Lebensmittel, Medikament, Stich, Pflanze)?</string>
+    <string name="key_n_allergy_known">Bekannte Allergie, exponiert</string>
+    <string name="key_a_allergy_known_yes">Ja</string>
+    <string name="key_a_allergy_known_no">Nein</string>
+    <string name="key_q_diabetic">Haben sie Diabetes?</string>
+    <string name="key_n_diabetic">Diabetes</string>
+    <string name="key_a_diabetic_yes">Ja</string>
+    <string name="key_a_diabetic_no">Nein</string>
+    <string name="key_q_seizure_hx">Hat jemand einen Krampfanfall gesehen (Zucken, Versteifen, starrer Blick) oder haben sie Epilepsie?</string>
+    <string name="key_n_seizure_hx">Krampfanfall gesehen oder Epilepsie</string>
+    <string name="key_a_seizure_hx_yes">Ja</string>
+    <string name="key_a_seizure_hx_no">Nein</string>
+    <string name="key_q_altitude">Waren sie in der letzten Woche über 6.500 ft (2.000 m)?</string>
+    <string name="key_n_altitude">Kürzliche Höhe</string>
+    <string name="key_a_altitude_yes">Ja</string>
+    <string name="key_a_altitude_no">Nein</string>
+
+    <!-- Secondary assessment: focused checks -->
+    <string name="key_q_face">Fazialisparese: Bitte sie zu lächeln. Hängt eine Seite?</string>
+    <string name="key_n_face">Fazialisparese</string>
+    <string name="key_a_face_droops">Hängt</string>
+    <string name="key_a_face_even">Gleichmäßig</string>
+    <string name="key_q_arm">Armdrift: Beide Arme ausstrecken, Augen zu. Sinkt einer ab?</string>
+    <string name="key_n_arm">Armdrift</string>
+    <string name="key_a_arm_drifts">Einer sinkt</string>
+    <string name="key_a_arm_level">Beide gleich hoch</string>
+    <string name="key_q_speech">Sprache: verwaschen oder seltsam?</string>
+    <string name="key_n_speech">Sprache</string>
+    <string name="key_a_speech_slurred">Verwaschen oder seltsam</string>
+    <string name="key_a_speech_clear">Klar</string>
+    <string name="key_q_befast">Plötzlicher Gleichgewichtsverlust, Sehänderung, Taubheit oder Schwäche auf einer Seite, schlimmste Kopfschmerzen aller Zeiten oder Anzeichen, die kamen und gingen?</string>
+    <string name="key_n_befast">Weitere Schlaganfallzeichen</string>
+    <string name="key_a_befast_yes">Ja</string>
+    <string name="key_a_befast_no">Nein</string>
+    <string name="key_q_walk">Können sie Ferse an Zehen in gerader Linie gehen?</string>
+    <string name="key_n_walk">Ferse-Zehe-Gang</string>
+    <string name="key_a_walk_straight">Ja, sicher</string>
+    <string name="key_a_walk_stumbles">Nein, stolpert oder kann nicht</string>
+    <string name="key_q_chest">Brustschmerz, Druck oder Unbehagen oder Schmerz, der in Arm, Kiefer, Hals oder Rücken ausstrahlt?</string>
+    <string name="key_n_chest">Brustbeschwerden</string>
+    <string name="key_a_chest_yes">Ja</string>
+    <string name="key_a_chest_no">Nein</string>
+
+    <!-- Read off the latest vital signs, not asked: how the screen and note name them -->
+    <string name="key_q_pulse">Zähle die Herzfrequenz unter Vitalzeichen.</string>
+    <string name="key_n_pulse">HF</string>
+    <string name="key_a_pulse_fast">über 100</string>
+    <string name="key_a_pulse_normal">100 oder darunter</string>
+    <string name="key_q_resp">Zähle die Atemfrequenz unter Vitalzeichen.</string>
+    <string name="key_n_resp">AF</string>
+    <string name="key_a_resp_fast">über 30</string>
+    <string name="key_q_vskin">Vermerke die Haut unter Vitalzeichen.</string>
+    <string name="key_n_vskin">SCTM</string>
+    <string name="key_a_vskin_pale_cool">blass oder grau, kühl oder feucht</string>
+    <string name="key_a_vskin_blue">blaue Lippen</string>
+    <string name="key_q_pupils">Prüfe die Pupillen unter Vitalzeichen.</string>
+    <string name="key_n_pupils">Pupillen</string>
+    <string name="key_a_pupils_equal">Gleich und reagieren auf Licht</string>
+    <string name="key_a_pupils_unequal">Ungleich oder reagieren nicht</string>
+
+    <!-- Treatment and plan -->
+    <string name="key_q_plan">Evakuierungsentscheidung</string>
+    <string name="key_n_plan">Evakuierung</string>
+    <string name="key_a_plan_stay">Keine Evakuierung: hier behandeln und überwachen</string>
+    <string name="key_a_plan_walk">Zu Fuß hinaus (Selbstevakuierung, nicht dringend)</string>
+    <string name="key_a_plan_carry">Hinaustragen (Trage)</string>
+    <string name="key_a_plan_rescue">Dringend: auf Rettung warten (Notrufnummer / Bergwacht)</string>
+
+    <!-- Written lines. SAMPLE and OPQRST carry their letter -->
+    <string name="key_field_who">Alter, Geschlecht, sonstiges Wichtiges</string>
+    <string name="key_field_name">Patientenname (optional)</string>
+    <string name="key_field_resources">Ressourcen (wer und was du hast)</string>
+    <string name="key_field_symptoms">S: Beschwerden und Symptome</string>
+    <string name="key_field_allergies">A: Allergien</string>
+    <string name="key_field_medicines">M: Medikamente</string>
+    <string name="key_field_past">P: Relevante Vorgeschichte</string>
+    <string name="key_field_last">L: Letzte Aufnahme und Ausscheidung (gegessen, getrunken, Urin, Stuhl)</string>
+    <string name="key_field_events">E: Ereignisse, die dazu führten</string>
+    <string name="key_field_onset">O: Beginn (wie es anfing)</string>
+    <string name="key_field_provokes">P: Provozieren / Lindern (schlimmer oder besser)</string>
+    <string name="key_field_quality">Q: Qualität (wie es sich anfühlt)</string>
+    <string name="key_field_radiates">R: Region / Ausstrahlung (wohin es sich ausbreitet)</string>
+    <string name="key_field_severity">S: Stärke, 0 bis 10</string>
+    <string name="key_field_time">T: Zeit (wie lange)</string>
+
+    <!-- Vital signs: skin words, HR rhythm, RR quality, and AVPU as its one letter -->
+    <string name="key_skin_pink">rosa</string>
+    <string name="key_skin_pale">blass</string>
+    <string name="key_skin_grey">grau</string>
+    <string name="key_skin_flushed">gerötet</string>
+    <string name="key_skin_blue">blaue Lippen</string>
+    <string name="key_skin_warm">warm</string>
+    <string name="key_skin_cool">kühl</string>
+    <string name="key_skin_hot">heiß</string>
+    <string name="key_skin_dry">trocken</string>
+    <string name="key_skin_clammy">feucht</string>
+    <string name="key_skin_sweaty">schweißig</string>
+    <string name="key_rhythm_regular">regelmäßig</string>
+    <string name="key_rhythm_irregular">unregelmäßig</string>
+    <string name="key_quality_easy">leicht</string>
+    <string name="key_quality_labored">angestrengt</string>
+    <string name="key_quality_noisy">geräuschvoll</string>
+    <string name="key_pupils_short_equal">PERRL</string>
+    <string name="key_pupils_short_unequal">ungleich oder starr</string>
+    <string name="key_avpu_short_alert">A</string>
+    <string name="key_avpu_short_voice">V</string>
+    <string name="key_avpu_short_pain">P</string>
+    <string name="key_avpu_short_none">U</string>
+
+    <!-- The SOAP note, as sent. Times are 24-hour, HH:MM -->
+    <!-- First line. %1$s the day it began (Nov 18, 2026), %2$s the start, %3$s the latest -->
+    <string name="note_head">SOAP-Notiz %1$s, %2$s–%3$s · Field Kit</string>
+    <!-- %1$s the position, %2$s meters, %3$s the time -->
+    <string name="note_where">Wo: %1$s (±%2$s m, %3$s)</string>
+    <string name="note_where_no_accuracy">Wo: %1$s (%2$s)</string>
+    <string name="note_where_none">Wo: nicht erfasst</string>
+    <!-- The same position as a US National Grid reference. %1$s is it -->
+    <string name="note_grid">USNG: %1$s</string>
+    <string name="note_nothing">–</string>
+    <string name="note_who">Patient: %1$s</string>
+    <string name="note_name">Name: %1$s</string>
+    <!-- %1$s what happened, %2$s when it was answered -->
+    <string name="note_what">MOI/NOI: %1$s %2$s</string>
+    <string name="note_how">Zustand: %1$s.</string>
+    <string name="note_pulse">HF %1$s</string>
+    <string name="note_breaths">AF %1$s</string>
+    <string name="note_pages">Problemliste: %1$s</string>
+    <string name="note_done">Behandlung und Plan: %1$s</string>
+    <string name="note_avpu">Bewusstsein</string>
+    <string name="note_pulse_row">HF</string>
+    <string name="note_rhythm_row">Rhythmus</string>
+    <string name="note_breaths_row">AF</string>
+    <string name="note_quality_row">Qualität</string>
+    <string name="note_skin_row">SCTM</string>
+    <string name="note_pupils_row">Pupillen</string>
+    <!-- %1$s is the pages, each ending in a full stop -->
+    <string name="note_fits">Beurteilung (Problemliste): %1$s</string>
+    <string name="note_fits_none">Beurteilung (Problemliste): noch keine erkannt.</string>
+    <string name="note_still">Noch nicht ausgeschlossen: %1$s</string>
+    <!-- A page not yet ruled out, and what hasn't been checked: "Head injury: Head or spine mechanism not checked" -->
+    <string name="note_still_one">%1$s: %2$s nicht geprüft</string>
+    <!-- %1$s is a number of minutes -->
+    <string name="note_recheck">Überwachung: Vitalzeichen alle %1$s min.</string>
+
+    <!-- The reassessment reminder -->
+    <string name="recheck_off">Benachrichtigungen sind aus, daher ist eine Erinnerung nur ein kurzes Vibrieren.</string>
+    <string name="recheck_turn_on">Benachrichtigungen einschalten</string>
+    <string name="recheck_channel">Erinnerungen zur Nachkontrolle</string>
+    <string name="recheck_end">Untersuchung beenden</string>
+    <string name="reminder_open">Untersuchung öffnen</string>
+    <string name="reminder_later">Später</string>
+    <string name="reminder_none">Keine Untersuchung geöffnet.</string>
+    <string name="reminder_close">Schließen</string>
+    <string name="reminder_also_due">Auch fällig: %1$s</string>
+    <string name="recheck_title">Zeit für die Nachkontrolle</string>
+    <string name="recheck_text">Bewusstsein, Atemweg, Atmung, HF, AF und Haut (SCTM) erneut beurteilen. Füge der Notiz einen Satz Vitalzeichen hinzu.</string>
+
+    <!-- ============================================================ -->
+    <!-- About -->
+
+    <string name="about_title">Field Kit %1$s</string>
+    <string name="about_what">Erste Hilfe, Knoten und ein Kompass, die ohne Signal funktionieren: Erste-Hilfe-Seiten, die sofort zeigen, was jetzt zu tun ist, eine Patientenuntersuchung, zwölf Knoten und ein Bund, ein Kompass mit deiner Position, SOS über den Kamerablitz und eine Notfallkarte. Es ist ein Nachschlagewerk, keine Ausbildung; rufe im Notfall zuerst deine örtliche Notrufnummer an.</string>
+    <string name="about_aid">Erste-Hilfe-Seiten nach aktuellen Leitlinien: US-amerikanische Regierungsquellen (MedlinePlus, CDC, NPS und andere), die Erste-Hilfe-Leitlinien von AHA und Rotem Kreuz und die Wilderness Medical Society, jeweils auf ihrer Seite genannt. Sie ersetzen keine Ausbildung.</string>
+    <string name="about_privacy_head">Datenschutz</string>
+    <string name="about_privacy">Alles, was du in diese App eingibst, bleibt auf diesem Telefon. Sie hat keinen Internetzugang, daher wird nichts irgendwohin gesendet und nichts über dich gesammelt. Der Standort wird nur gelesen, solange der Kompass, deine Position oder eine von dir begonnene Notiz geöffnet ist, und nur verwendet, um ihn dir anzuzeigen. Die Notfallkarte erscheint nur dann auf dem Sperrbildschirm, wenn du das einschaltest. Die Erinnerung zur Nachkontrolle nutzt den Wecker, die Benachrichtigung und die Vibration des Telefons. Alles, was du teilst, geht nur dorthin, wohin du es sendest. Es gibt keine Werbung, keine Analyse und kein Tracking. Sicherungen und Exporte gehen nur dorthin, wo du sie speichern willst. „Lamas füttern“ unter Über öffnet nur beim Antippen eine Spendenseite (square.link) im Browser. Die App sendet nichts dorthin; wenn du spendest, wird die Zahlung auf dieser Seite von Square abgewickelt, nicht von dieser App.</string>
+    <string name="about_terms_head">Bedingungen</string>
+    <string name="about_terms">Diese App ist freie Software unter der GNU General Public License, nur Version 3. Sie kommt ohne jede Gewährleistung: Nutzung auf eigenes Risiko. Die Erste-Hilfe-Seiten sind ein Nachschlagewerk, keine Ausbildung und kein medizinischer Rat, und nichts hier ersetzt den Rettungsdienst. Eine Spende über „Lamas füttern“ ist freiwillig und schaltet nichts frei: Die App ist mit oder ohne Spende gleich.</string>
+    <string name="about_disclaimer_head">Erste Hilfe</string>
+    <string name="about_disclaimer">Dies ist ein Nachschlagewerk für Erste Hilfe, keine Ausbildung und kein Ersatz für den Rettungsdienst. Rufe im Notfall zuerst deine örtliche Notrufnummer an.</string>
+    <string name="about_licence">GNU General Public License v3</string>
+    <string name="about_feed_the_llamas">Lamas füttern</string>
+    <string name="about_no_browser">Auf diesem Telefon gibt es keinen Browser, um das zu öffnen.</string>
+    <string name="about_close">Schließen</string>
+    <!-- Several patients, undo, QR code and saving the note -->
+    <string name="patient_n">Patient %1$s</string>
+    <string name="patients_title">Patienten</string>
+    <!-- %1$s and %2$s are times -->
+    <string name="patients_row">begonnen %1$s · nächste Kontrolle %2$s</string>
+    <string name="key_patients">Patienten (%1$d)</string>
+    <string name="key_another">Weiterer Patient</string>
+    <string name="key_name_card">Meinen Namen von der Karte verwenden</string>
+    <string name="key_reset">Diesen Patienten neu starten</string>
+    <string name="key_reset_armed">Löscht diesen Patienten — erneut tippen</string>
+    <string name="home_key_several">%1$d Patienten offen</string>
+    <string name="home_undo_note">Rückgängig: Notiz gelöscht</string>
+    <string name="home_undo_open">Rückgängig: Untersuchung zurückgesetzt</string>
+    <string name="recheck_text_named">%1$s: Bewusstsein, Atemweg, Atmung, HF, AF und Haut (SCTM) erneut beurteilen. Füge der Notiz einen Satz Vitalzeichen hinzu.</string>
+    <string name="note_qr">Als QR-Code anzeigen</string>
+    <string name="note_save">Als Datei speichern</string>
+    <string name="note_saved">Gespeichert.</string>
+    <string name="note_save_failed">Die Datei konnte nicht gespeichert werden.</string>
+    <string name="note_file_name">Field Kit Notiz.txt</string>
+    <string name="qr_title">QR-Code</string>
+    <string name="qr_n">Code %1$d von %2$d</string>
+    <string name="qr_hint">Halte das Telefon ruhig für den Scanner. Der Code enthält den Text der Notiz.</string>
+    <string name="qr_hint_many">Die Notiz steckt in mehreren Codes. Scanne sie der Reihe nach, einen nach dem anderen.</string>
+    <string name="qr_prev">Vorheriger Code</string>
+    <string name="qr_next">Nächster Code</string>
+    <string name="about_licences">Lizenzen</string>
+    <string name="licences_title">Lizenzen</string>
+    <string name="licences_source_head">Quellcode</string>
+    <string name="licences_no_text">%s benötigt hier keinen Lizenztext.</string>
+    <string name="licences_licence">Field Kit ist freie Software: GPL-3.0-only, Copyright wander wildwood. Es enthält außerdem Code von kCompass unter derselben Lizenz. Was ihm zugrunde liegt, behält seine eigenen Lizenzen, unten aufgeführt.</string>
+    <string name="licences_back">Zurück</string>
+    <string name="about_no_browser_address">Es ist kein Browser installiert. Die Adresse lautet %1$s.</string>
+    <string name="licences_full_head">Vollständige Texte</string>
+    <string name="licences_full_gpl">GNU General Public License v3 (Volltext)</string>
+    <string name="licences_full_apache">Apache License 2.0 (Volltext)</string>
+    <string name="licences_full_ofl">SIL Open Font License 1.1 (Volltext)</string>
+    <!-- shared-about: contact row + privacy section (edit in /opt/projects/shared-about) -->
+    <string name="about_write_to">Schreib an %1$s</string>
+    <string name="about_no_mail_app">Es ist keine E-Mail-App installiert. Die Adresse lautet %1$s.</string>
+    <string name="about_open_drawer">%1$s öffnen</string>
+    <string name="about_close_drawer">%1$s schließen</string>
+    <string name="about_contact_head">Kontakt</string>
+    <string name="about_links_head">Links</string>
+    <string name="privacy_who_title">Wer wir sind</string>
+    <string name="privacy_who">Diese App wird von wander wildwood entwickelt, einem unabhängigen Entwickler: eine Person, kein Unternehmen. Damit ist wander wildwood verantwortlich für alles, was die App selbst verarbeitet, und das ist sehr wenig: Was du eingibst, bleibt auf diesem Telefon, sofern du es nicht selbst irgendwohin sendest, und beim Entwickler kommt nichts an.</string>
+    <string name="privacy_contact_title">So erreichst du uns</string>
+    <string name="privacy_contact">Schreib an email@wanderthe.dev, zu deinen Daten oder allem anderen.</string>
+    <string name="privacy_rights_title">Deine Rechte</string>
+    <string name="privacy_rights">Nach der DSGVO kannst du Auskunft über die zu dir gespeicherten Daten verlangen, ihre Berichtigung oder Löschung, die Einschränkung der Verarbeitung oder Widerspruch dagegen, eine Kopie mitnehmen, eine Einwilligung widerrufen und dich bei einer Aufsichtsbehörde beschweren. Da die App nur auf deinem Telefon speichert, kannst du das meiste selbst tun: Beende oder lösche eine Notiz in der Patientenuntersuchung, bearbeite oder lösche die Notfallkarte, lösche die App-Daten in den Android-Einstellungen oder deinstalliere die App.</string>
+    <string name="privacy_basis_title">Rechtsgrundlage und Speicherdauer</string>
+    <string name="privacy_basis">Die App übermittelt dem Entwickler keine personenbezogenen Daten, daher braucht er dafür keine Rechtsgrundlage nach der DSGVO. Was die App auf diesem Telefon tut, tut sie für dich und deinen eigenen Gebrauch.</string>
+    <string name="privacy_kept">Was die App auf diesem Telefon speichert, bleibt, bis du es löschst, die App-Daten in den Android-Einstellungen löschst oder die App deinstallierst. Was außerhalb der App gespeichert, geteilt oder synchronisiert wird, bleibt dort, bis es dort entfernt wird.</string>
+    <string name="privacy_home">Wenn Home, der Launcher des Autors, auf dem Telefon installiert ist, folgt die App seinem Dunkelmodus-Schalter. Sie fragt Home nur, ob der Dunkelmodus an ist, und die Antwort bleibt auf dem Telefon.</string>
+    <string name="legal_updated">Zuletzt aktualisiert am 29. Dezember 2026.</string>
+    <!-- /shared-about -->
+    <string name="page_arrow_previous">Vorherige Seite</string>
+    <string name="page_arrow_next">Nächste Seite</string>
+    <string name="selection_more">Mehr</string>
+</resources>
